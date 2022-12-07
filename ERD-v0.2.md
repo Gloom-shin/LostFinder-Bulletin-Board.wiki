@@ -2,8 +2,7 @@
 ### 게시판 위주의 구현진행
   - 습득신고 및 마이페이지는 추후 구현할 예정
   - 게시판 테이블은 파란색으로 구분
-![image](https://user-images.githubusercontent.com/104331549/206174069-f50bdc89-579d-470e-bfbb-f256d3ba37ac.png)
-
+![image](https://user-images.githubusercontent.com/104331549/206189312-709846c4-93ad-4b66-aa36-d511604bddd6.png)
 ### 1. 회원관리
  - 소셜로그인으로 구현할 계획이라 임시로 간단하게 기본적인 정보만 담았다. 
  - email, username, nickname 등
